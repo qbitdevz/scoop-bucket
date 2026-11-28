@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_windows_amd64.zip",
+            "bin": [
+                "qbit-jay.exe"
+            ],
+            "hash": "86bb42aa4d94e046b019c9b201ba8436a164494d22d1c0f82febba6d83c2c816"
+        },
+        "arm64": {
+            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.1.0/qbit-jay_0.1.0_windows_arm64.zip",
+            "bin": [
+                "qbit-jay.exe"
+            ],
+            "hash": "c3612e90263d4412a8c8ea849e7ddee31316945672e823efa3856d3ebd9f74d1"
+        }
+    },
+    "homepage": "https://github.com/qbitdevz/qbit-jay",
+    "license": "MIT",
+    "description": "Persistent memory for AI coding agents. Agent-agnostic, single binary, zero dependencies."
+}
