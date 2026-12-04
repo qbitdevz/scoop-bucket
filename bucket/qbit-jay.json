@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.2.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_windows_amd64.zip",
+            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.1/qbit-jay_0.2.1_windows_amd64.zip",
             "bin": [
                 "qbit-jay.exe"
             ],
-            "hash": "21ded26ff09a57889abf4b3380b31a01a5e1d35f60a9e149810c1e1e90a7d2f2"
+            "hash": "2dd594d04482c879d0e845d6723714034dfed374d1c0859d5ecb34b143646f55"
         },
         "arm64": {
-            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.0/qbit-jay_0.2.0_windows_arm64.zip",
+            "url": "https://github.com/qbitdevz/qbit-jay/releases/download/v0.2.1/qbit-jay_0.2.1_windows_arm64.zip",
             "bin": [
                 "qbit-jay.exe"
             ],
-            "hash": "41ab81684308e71c9a0dd1e4a455f68839bebc7f2950b61d2a62c87b11a73cff"
+            "hash": "88854a78e2bc5543072b387ca58478103f668397aaabfe820dfeefb05bc039f5"
         }
     },
     "homepage": "https://github.com/qbitdevz/qbit-jay",
